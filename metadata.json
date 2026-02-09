@@ -1,0 +1,8 @@
+{
+  "name": "ISLAMABAS EDTECH CONSULT",
+  "description": "A comprehensive AI-powered EdTech platform for Nigerian schools, offering automated lesson notes, exam setup, and result computation aligned with NERDC standards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
